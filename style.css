@@ -1,0 +1,118 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body{
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(to right, #141e30, #243b55);
+
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* Main Container */
+.container{
+    text-align: center;
+
+    background: rgba(255,255,255,0.1);
+
+    padding: 40px;
+
+    border-radius: 15px;
+
+    width: 350px;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* Title */
+h1{
+    margin-bottom: 20px;
+}
+
+/* Time Display */
+#display{
+    font-size: 50px;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.buttons{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+/* Button Style */
+button{
+    padding: 10px 20px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+button:hover{
+    transform: scale(1.05);
+}
+
+/* Individual Button Colors */
+#start{
+    background: green;
+    color: white;
+}
+
+#pause{
+    background: orange;
+    color: white;
+}
+
+#reset{
+    background: red;
+    color: white;
+}
+
+#lap{
+    background: blue;
+    color: white;
+}
+
+/* Lap Section */
+.laps{
+    margin-top: 25px;
+
+    text-align: left;
+}
+
+/* Lap List */
+#lapList{
+    margin-top: 10px;
+
+    max-height: 150px;
+
+    overflow-y: auto;
+}
+
+/* Each Lap */
+#lapList li{
+    padding: 8px;
+
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
